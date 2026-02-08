@@ -1,0 +1,50 @@
+{
+  "name": "@apollo-deploy/job-runner-event",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Event adapter for @apollo-deploy/job-runner - Event-driven execution strategy",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@apollo-deploy/job-runner": "workspace:*"
+  },
+  "devDependencies": {
+    "@apollo-deploy/tsconfig": "workspace:*",
+    "@types/node": "^22.13.4",
+    "bun-types": "^1.3.3",
+    "fast-check": "^4.3.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "job-runner",
+    "event-driven",
+    "reactive",
+    "event-bus",
+    "background-jobs"
+  ]
+}

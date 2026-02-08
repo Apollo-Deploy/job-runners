@@ -1,0 +1,115 @@
+{
+  "name": "@apollo-deploy/job-runner",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Framework-agnostic job execution system with pluggable execution strategies",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js",
+      "require": "./dist/types.cjs"
+    },
+    "./errors": {
+      "types": "./dist/errors.d.ts",
+      "import": "./dist/errors.js",
+      "require": "./dist/errors.cjs"
+    },
+    "./base-worker": {
+      "types": "./dist/BaseWorker.d.ts",
+      "import": "./dist/BaseWorker.js",
+      "require": "./dist/BaseWorker.cjs"
+    },
+    "./worker-factory": {
+      "types": "./dist/WorkerFactory.d.ts",
+      "import": "./dist/WorkerFactory.js",
+      "require": "./dist/WorkerFactory.cjs"
+    },
+    "./worker-registry": {
+      "types": "./dist/WorkerRegistry.d.ts",
+      "import": "./dist/WorkerRegistry.js",
+      "require": "./dist/WorkerRegistry.cjs"
+    },
+    "./execution-context": {
+      "types": "./dist/ExecutionContext.d.ts",
+      "import": "./dist/ExecutionContext.js",
+      "require": "./dist/ExecutionContext.cjs"
+    },
+    "./serializer": {
+      "types": "./dist/Serializer.d.ts",
+      "import": "./dist/Serializer.js",
+      "require": "./dist/Serializer.cjs"
+    },
+    "./middleware": {
+      "types": "./dist/middleware/index.d.ts",
+      "import": "./dist/middleware/index.js",
+      "require": "./dist/middleware/index.cjs"
+    },
+    "./middleware-pipeline": {
+      "types": "./dist/MiddlewarePipeline.d.ts",
+      "import": "./dist/MiddlewarePipeline.js",
+      "require": "./dist/MiddlewarePipeline.cjs"
+    },
+    "./memory-adapter": {
+      "types": "./dist/MemoryAdapter.d.ts",
+      "import": "./dist/MemoryAdapter.js",
+      "require": "./dist/MemoryAdapter.cjs"
+    },
+    "./event-bus": {
+      "types": "./dist/EventBus.d.ts",
+      "import": "./dist/EventBus.js",
+      "require": "./dist/EventBus.cjs"
+    },
+    "./job-runner": {
+      "types": "./dist/JobRunner.d.ts",
+      "import": "./dist/JobRunner.js",
+      "require": "./dist/JobRunner.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@apollo-deploy/tsconfig": "workspace:*",
+    "@types/node": "^22.13.4",
+    "bun-types": "^1.3.3",
+    "fast-check": "^4.3.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.6.3"
+  },
+  "peerDependencies": {
+    "reflect-metadata": "^0.2.0"
+  },
+  "peerDependenciesMeta": {
+    "reflect-metadata": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "job-runner",
+    "background-jobs",
+    "task-queue",
+    "worker",
+    "scheduler"
+  ]
+}
